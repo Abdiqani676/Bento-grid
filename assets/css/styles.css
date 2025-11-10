@@ -1,0 +1,180 @@
+.attribution { font-size: 11px; text-align: center; grid-column: span 4;}
+.attribution a { color: hsl(228, 45%, 44%); }
+
+/* ===== Base Reset ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    padding: 4rem;
+    background-color: #f5f3f7;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== Main Grid ===== */
+.main {
+    width: 50rem;
+    height: 40rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 1.25rem;
+    padding: 3rem 6rem;
+    border-radius: 0.5rem;
+    color: hsl(0, 0%, 7%);
+    box-shadow: 5px 5px 5px 5px rgba(0,0,0,0.1);
+}
+
+.card {
+    border-radius: 0.5rem;
+    padding: 1rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ===== Individual Cards ===== */
+.s-media-AI {
+    background-color: hsl(256, 67%, 59%);
+    grid-column: 2 / span 2;
+    grid-row: 1 / span 2;
+    align-items: center;
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+}
+.s-media-AI span { color: hsl(39, 100%, 71%); }
+.s-media-AI img { width: 9rem; margin: 0.5rem 0; }
+
+.mult-acc {
+    background-color: hsl(0, 0%, 100%);
+    grid-column: 2;
+    grid-row: 3;
+    font-size: 0.81rem;
+    padding: 1rem;
+    
+    box-shadow: 2px 2px 2px 2px rgba(0,0,0,0.1);
+}
+.mult-acc img { width: 9.5rem; margin-top: 1rem; }
+
+.maintain-posting {
+    background-color: hsl(39, 100%, 71%);
+    grid-column: 3;
+    grid-row: 3;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    line-height: 1rem;
+    gap: 2px;
+    text-align: left;
+
+    
+    
+    
+}
+.maintain-posting h4{
+    margin-top: 3rem;
+}
+.maintain-posting img { width: 7rem; }
+
+.schedule-s-media {
+    background-color: hsl(254, 88%, 90%);
+    grid-column: 4;
+    grid-row: 1 / span 3;
+    font-size: 0.875rem;
+    text-align: left;
+}
+.schedule-s-media img { width: 12rem; margin: 0.5rem 0; }
+.schedule-s-media p { font-size: 0.65rem; font-weight: 500; }
+
+.grow-followers {
+    background-color: hsl(256, 67%, 59%);
+    grid-column: 3 / span 2;
+    grid-row: 4;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    color: hsl(0, 0%, 100%);
+}
+.grow-followers img { width: 6rem; }
+
+.audience-growth {
+    background-color: hsl(0, 0%, 100%);
+    grid-column: 2;
+    grid-row: 4;
+    font-size: 0.7rem;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+.audience-growth h1 { font-size: 1.5rem; font-weight: 700; }
+.audience-growth img { width: 5.4rem; }
+
+.create-quick {
+    background-color: hsl(31, 66%, 93%);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    align-items: center;
+    text-align: center;
+}
+.create-quick span { color: hsl(256, 67%, 59%); }
+.create-quick img { width: 7.5rem; margin-top: 1rem; }
+
+.using-AI {
+    background-color: hsl(39, 100%, 71%);
+    grid-column: 1;
+    grid-row: 3 / span 2;
+    font-size: 1.125rem;
+    font-weight: 500;
+    row-gap: 0.75rem;
+}
+.using-AI img { width: 6rem; }
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 375px) {
+body {
+    padding: 1rem;
+}
+
+.main {
+    width: 60%;
+    height: auto;
+    grid-template-columns: 1fr; /* 1 COLUMN ONLY */
+    grid-template-rows: auto;
+    padding: 1.5rem;
+}
+
+.card {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+}
+
+/* Order all cards vertically */
+.create-quick   { grid-column: 1; grid-row: 7; }
+.s-media-AI     { grid-column: 1; grid-row: 1; }
+.mult-acc       { grid-column: 1; grid-row: 2; }
+.maintain-posting { grid-column: 1; grid-row: 3; }
+.schedule-s-media { grid-column: 1; grid-row: 4; }
+.audience-growth { grid-column: 1; grid-row: 6; }
+.grow-followers  { grid-column: 1; grid-row: 5; flex-direction: column; }
+.using-AI        { grid-column: 1; grid-row: 8; }
+
+/* Adjust images */
+.card img {
+    width: 60%;
+    max-width: 250px;
+    height: auto;
+}
+}
